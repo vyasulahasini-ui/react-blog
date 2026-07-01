@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction to React",
+    "category": "React",
+    "author": "Hasini"
+  },
+  {
+    "id": 2,
+    "title": "HTML Basics",
+    "category": "HTML",
+    "author": "Rahul"
+  },
+  {
+    "id": 3,
+    "title": "CSS Flexbox Guide",
+    "category": "CSS",
+    "author": "Anjali"
+  },
+  {
+    "id": 4,
+    "title": "React Hooks",
+    "category": "React",
+    "author": "Kiran"
+  },
+  {
+    "id": 5,
+    "title": "JavaScript ES6",
+    "category": "JavaScript",
+    "author": "Priya"
+  }
+]
